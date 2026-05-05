@@ -1,0 +1,41 @@
+Using device: cuda
+
+Epoch 1
+Train Loss: 0.3143
+Val Loss: 0.2906
+AUC: 0.6492
+F1 Micro: 0.2336
+F1 Macro: 0.0709
+Precision: 0.6088
+Recall: 0.1445
+Accuracy: 0.8867
+Specificity: 0.9874
+
+Epoch 2
+Train Loss: 0.2876
+Val Loss: 0.2789
+AUC: 0.6928
+F1 Micro: 0.3238
+F1 Macro: 0.1128
+Precision: 0.6149
+Recall: 0.2198
+Accuracy: 0.8904
+Specificity: 0.9813
+
+Epoch 3
+Train Loss: 0.2769
+Val Loss: 0.2723
+AUC: 0.7082
+F1 Micro: 0.3645
+F1 Macro: 0.1121
+Precision: 0.6113
+Recall: 0.2597
+Accuracy: 0.8918
+Specificity: 0.9776
+
+All metrics saved at: ./outputs_resnet50/20260503-2205
+Loss curve saved at: ./outputs_resnet50/20260503-2205/loss_curve.png
+ROC curve saved at: ./outputs_resnet50/20260503-2205/roc_curve.png
+PR curve saved at: ./outputs_resnet50/20260503-2205/pr_curve.png
+
+Training Completed with Advanced Metrics + Curves Saved

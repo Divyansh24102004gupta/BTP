@@ -1,0 +1,43 @@
+0.7%1.5%2.2%3.0%3.7%4.5%5.2%6.0%6.7%7.4%8.2%8.9%9.7%10.4%11.2%11.9%12.6%13.4%14.1%14.9%15.6%16.4%17.1%17.9%18.6%19.3%20.1%20.8%21.6%22.3%23.1%23.8%24.5%25.3%26.0%26.8%27.5%28.3%29.0%29.8%30.5%31.2%32.0%32.7%33.5%34.2%35.0%35.7%36.4%37.2%37.9%38.7%39.4%40.2%40.9%41.7%42.4%43.1%43.9%44.6%45.4%46.1%46.9%47.6%48.3%49.1%49.8%50.6%51.3%52.1%52.8%53.6%54.3%55.0%55.8%56.5%57.3%58.0%58.8%59.5%60.2%61.0%61.7%62.5%63.2%64.0%64.7%65.5%66.2%66.9%67.7%68.4%69.2%69.9%70.7%71.4%72.1%72.9%73.6%74.4%75.1%75.9%76.6%77.4%78.1%78.8%79.6%80.3%81.1%81.8%82.6%83.3%84.0%84.8%85.5%86.3%87.0%87.8%88.5%89.3%90.0%90.7%91.5%92.2%93.0%93.7%94.5%95.2%95.9%96.7%97.4%98.2%98.9%99.7%100.0%
+Using device: cuda
+Downloading: "https://download.pytorch.org/models/regnet_y_400mf-c65dace8.pth" to /DATA/deeksha_2422cs19/.cache/torch/hub/checkpoints/regnet_y_400mf-c65dace8.pth
+
+Epoch 1
+Train Loss: 1.3524
+Val Loss: 1.2461
+AUC: 0.7492
+F1 Micro: 0.4251
+F1 Macro: 0.2981
+Precision: 0.2967
+Recall: 0.7495
+Accuracy: 0.7579
+Specificity: 0.7590
+
+Epoch 2
+Train Loss: 1.2444
+Val Loss: 1.2808
+AUC: 0.7646
+F1 Micro: 0.4828
+F1 Macro: 0.3237
+Precision: 0.3628
+Recall: 0.7216
+Accuracy: 0.8154
+Specificity: 0.8281
+
+Epoch 3
+Train Loss: 1.2098
+Val Loss: 1.1688
+AUC: 0.7823
+F1 Micro: 0.4745
+F1 Macro: 0.3337
+Precision: 0.3459
+Recall: 0.7553
+Accuracy: 0.8001
+Specificity: 0.8062
+
+All metrics saved at: ./outputs_regnet/20260505-0844
+Loss curve saved at: ./outputs_regnet/20260505-0844/loss_curve.png
+ROC curve saved at: ./outputs_regnet/20260505-0844/roc_curve.png
+PR curve saved at: ./outputs_regnet/20260505-0844/pr_curve.png
+
+Training Completed with Advanced Metrics + Curves Saved
